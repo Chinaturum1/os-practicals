@@ -1,0 +1,6 @@
+# Compiled binaries
+practical1_mutex/mutex_demo
+practical2_producer_consumer/producer_consumer
+practical3_semaphore/semaphore_demo
+practical4_shared_memory/shared_memory_demo
+*.o
